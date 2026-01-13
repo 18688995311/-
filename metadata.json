@@ -1,0 +1,7 @@
+{
+  "name": "StyleSwap AI",
+  "description": "Transform your photos into artistic masterpieces using Gemini 2.5 Flash Image. Choose from presets or create your own unique style.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
